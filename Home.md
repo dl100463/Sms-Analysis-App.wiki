@@ -29,7 +29,8 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 + En terme de capteurs, est utilisé la sonde système permettant d'obtenir la liste des sms utilisée par l'application de gestion des sms du télephone. Les données utiles pour notre projet obtenues par ces capteurs seront, une fois extraites de la base de donnée SQLite via un curseur :
     + la personne contactée par sms
     + la date et l'heure de l'envoi du sms
++ En terme d'API, est utilisé android.provider.Telephony.Sms.Conversations (lien vers la doc : https://developer.android.com/reference/android/provider/Telephony.Sms.Conversations.html) pour avoir accès aux sms envoyés.
 
 ## Faisabilité des choix
 
-Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android qui permet d'accéder a la base de données stockant tous les sms envoyés par l'application d'Android de gestion des sms (lien vers la doc : https://developer.android.com/reference/android/provider/Telephony.Sms.Conversations.html). Il sera ainsi possible de récupérer toutes les informations dont nous avons besoin afin de fournir suffisamment de données à l'algorithme d'apprentissage.
+Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android qui permet d'accéder a la base de données stockant tous les sms envoyés par l'application d'Android de gestion des sms. Il sera ainsi possible de récupérer toutes les informations dont nous avons besoin afin de fournir suffisamment de données à l'algorithme d'apprentissage.

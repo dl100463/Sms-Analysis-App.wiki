@@ -33,4 +33,4 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 
 ## Faisabilité des choix
 
-Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android qui permet d'accéder à la base de données stockant tous les sms envoyés par l'application d'Android de gestion des sms. Il sera ainsi possible de récupérer toutes les informations dont nous avons besoin afin de fournir suffisamment de données à l'algorithme d'apprentissage qui pourra alors déduire les personnes les plus fréquement contactées par sms.
+Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android qui permet d'accéder à la base de données stockant tous les sms envoyés par l'application d'Android de gestion des sms. Il sera ainsi possible de récupérer toutes les informations dont nous avons besoin pour fournir suffisamment de données à l'algorithme d'apprentissage qui pourra alors déduire les personnes les plus fréquement contactées par sms.

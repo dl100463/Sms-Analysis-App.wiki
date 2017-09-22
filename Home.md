@@ -24,7 +24,7 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
     + Résumé des fiches techniques en terme de ressources du SmartPhone (capteurs mais aussi Data collectés par le Mobile)
 + Caractéristiques de l'OS et des environnements logiciels utilisables pour développer sur ce SmartPHone
 
-## Ressouces utilisées dans le Projet
+## Ressources utilisées dans le Projet
 
 + En terme de capteurs, est utilisé la sonde système permettant d'obtenir la liste des sms envoyés.
 + SDK/API pour accéder a l'information : ?

@@ -20,7 +20,7 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 
 + Référence du SmartPhone : Motorola G3 2015
 + Caractéristiques techniques :
-    + [Lien vers les fiches techniques du constructeur](https://www.motorola.com/us/products/moto-g-gen-3)
+    + [Lien vers les fiches techniques du constructeur](https://www.motorola.com/us/products/moto-g-gen-3) (vers le bas de la page)
     + Résumé des fiches techniques en terme de ressources du SmartPhone (capteurs mais aussi Data collectés par le Mobile) : Gps, Proximity sensor, Accelerometer, Ambient light sensor
 + Caractéristiques de l'OS : Android 5.1.1
 + Caractéristiques des environnements logiciels utilisables pour développer sur ce SmartPhone : Android studio, Visual Studio (Xamarin)
@@ -30,7 +30,7 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 + En terme de capteurs, est utilisé la sonde système permettant d'obtenir la liste des sms utilisée par l'application de gestion des sms du télephone. Les données utiles pour notre projet obtenues par ces capteurs seront, une fois extraites de la base de donnée SQLite via un curseur :
     + la personne contactée par sms
     + la date et l'heure de l'envoi du sms
-+ En terme d'API, est utilisé android.provider.Telephony.Sms.Conversations (lien vers la doc : https://developer.android.com/reference/android/provider/Telephony.Sms.Conversations.html) pour avoir accès aux sms envoyés.
++ En terme d'API, est utilisé android.provider.Telephony.Sms.Conversations ([Lien vers la doc](https://developer.android.com/reference/android/provider/Telephony.Sms.Conversations.html)) pour avoir accès aux sms envoyés.
 
 ## Faisabilité des choix
 

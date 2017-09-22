@@ -1,4 +1,4 @@
-# Wiki du projet Texts-Analysis-App
+# Wiki du projet Sms-Analysis-App
 
 ## Présentation du projet
 

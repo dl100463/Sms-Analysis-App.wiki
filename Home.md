@@ -26,6 +26,10 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 
 ## Ressources utilisées dans le Projet
 
-+ En terme de capteurs, est utilisé la sonde système permettant d'obtenir la liste des sms envoyés.
++ En terme de capteurs, est utilisé la sonde système permettant d'obtenir la liste des sms utilisée par l'application de gestion des sms du télephone. Les données obtenues par ces capteurs seront, une fois extraites de la base de donnée SQLite via un curseur :
+    + la personne appelée
+    + la date et l'heure de l'envoi du sms
+    + le type de sms (Envoyé, Reçu, Draft)
+    + le contenu du message
 + SDK/API pour accéder a l'information : ?
 

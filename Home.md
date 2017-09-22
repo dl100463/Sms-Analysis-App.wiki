@@ -18,11 +18,12 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 
 ## Matériel disponbile
 
-+ Référence du SmartPhone
-+ Caractéristiques techniques
++ Référence du SmartPhone : Motorola G3 2015
++ Caractéristiques techniques :
     + Lien vers les fiches techniques du constructeur
-    + Résumé des fiches techniques en terme de ressources du SmartPhone (capteurs mais aussi Data collectés par le Mobile)
-+ Caractéristiques de l'OS et des environnements logiciels utilisables pour développer sur ce SmartPHone
+    + Résumé des fiches techniques en terme de ressources du SmartPhone (capteurs mais aussi Data collectés par le Mobile) : Gps, Proximity sensor, Accelerometer, Ambient light sensor
++ Caractéristiques de l'OS : Android 5.1.1
++ Caractéristiques des environnements logiciels utilisables pour développer sur ce SmartPhone : Android studio, Visual Studio (Xamarin)
 
 ## Ressources utilisées dans le Projet
 

@@ -8,4 +8,11 @@ Nom 2 : Matthieu BARZELLINO
 Créneau (AM ou PM) : AM  
 Nom du Projet : Texts Analysis App  
 
+## Courte description
+
+Ce projet a pour but de réaliser une application qui permettrait de savoir quelles sont les personnes auxquelles un utilisateur envoie le plus souvent des sms, non seulement pour qu'il puisse satisfaire sa curiosité mais surtout pour lui présenter rapidement les contacts a qui il envoie envoie souvent des sms.
+
+## Un scénario d'illustration du Projet
+
+Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs personnes différentes tout au long de la journée et doit a chaque fois parcourir sa liste des contacts afin de trouver la bonne personne, ou sa liste des derniers sms envoyés qui ne possède pas toujours les personnes les plus contactées par sms en haut. Il peut donc utiliser l'application pour obtenir directement les personnes qu'il va le plus probablement vouloir contacter si il sait ou pense que c'est une personne qu'il contacte fréquemment, de façon plus rapide que sans l'application. Il peut ensuite envoyer un message a ces personnes directement depuis l'application.
 

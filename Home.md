@@ -1,4 +1,4 @@
-### Wiki du projet Texts-Analysis-App
+# Wiki du projet Texts-Analysis-App
 
 ## Présentation du projet
 

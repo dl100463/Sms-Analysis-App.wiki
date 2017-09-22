@@ -26,4 +26,6 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 
 ## Ressouces utilisées dans le Projet
 
++ En terme de capteurs, est utilisé la sonde système permettant d'obtenir la liste des sms envoyés.
++ SDK/API pour accéder a l'information : ?
 

@@ -20,6 +20,8 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 
 + Référence du SmartPhone
 + Caractéristiques techniques
+    + Lien vers les fiches techniques du constructeur
+    + Résumé des fiches techniques en terme de ressources du SmartPhone (capteurs mais aussi Data collectés par le Mobile)
 + Caractéristiques de l'OS et des environnements logiciels utilisables pour développer sur ce SmartPHone
 
 ## Ressouces utilisées dans le Projet

@@ -16,3 +16,12 @@ Ce projet a pour but de réaliser une application qui permettrait de savoir quel
 
 Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs personnes différentes tout au long de la journée et doit a chaque fois parcourir sa liste des contacts afin de trouver la bonne personne, ou sa liste des derniers sms envoyés qui ne possède pas toujours les personnes les plus contactées par sms en haut de la liste. Il peut donc utiliser l'application pour obtenir directement les personnes qu'il va le plus probablement vouloir contacter si il sait ou pense que c'est une personne qu'il contacte fréquemment, de façon plus rapide que sans l'application. Il peut ensuite envoyer un message a ces personnes directement depuis l'application.
 
+## Matériel disponbile
+
++ Référence du SmartPhone
++ Caractéristiques techniques
++ Caractéristiques de l'OS et des environnements logiciels utilisables pour développer sur ce SmartPHone
+
+## Ressouces utilisées dans le Projet
+
+

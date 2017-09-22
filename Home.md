@@ -10,7 +10,7 @@ Nom du Projet : Texts Analysis App
 
 ## Courte description
 
-Ce projet a pour but de réaliser une application qui permettrait de savoir quelles sont les personnes auxquelles un utilisateur envoie le plus souvent des sms, non seulement pour qu'il puisse satisfaire sa curiosité mais surtout pour lui présenter rapidement les contacts a qui il envoie souvent des sms.
+Ce projet a pour but de réaliser une application qui permettrait de savoir quelles sont les personnes auxquelles un utilisateur envoie le plus souvent des sms, non seulement pour qu'il puisse satisfaire sa curiosité mais surtout pour lui présenter rapidement les contacts a qui il envoie le plus souvent des sms pour gagner du temps.
 
 ## Un scénario d'illustration du Projet
 

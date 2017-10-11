@@ -10,11 +10,11 @@ Nom du Projet : Sms Analysis App
 
 ## Courte description
 
-Ce projet a pour but de réaliser une application qui permettrait de savoir quelles sont les personnes auxquelles un utilisateur envoie le plus souvent des sms, non seulement pour qu'il puisse satisfaire sa curiosité mais surtout pour lui présenter rapidement les contacts a qui il envoie le plus souvent des sms pour gagner du temps.
+Ce projet a pour but de réaliser une application qui permettrait de savoir quelles sont les personnes avec lesquelles un utilisateur est le plus en contact par sms selon la plage horaire où il se trouve, non seulement pour qu'il puisse satisfaire sa curiosité mais surtout pour lui présenter rapidement les contacts qu'il contacte le plus souvent par sms dans la plage horaire où il se trouve pour gagner du temps.
 
 ## Un scénario d'illustration du Projet
 
-Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs personnes différentes tout au long de la journée et doit à chaque fois parcourir sa liste des contacts afin de trouver la bonne personne, ou sa liste des derniers sms envoyés qui ne possède pas toujours les personnes les plus contactées par sms en haut de la liste. Il peut donc utiliser l'application pour obtenir directement les personnes qu'il va le plus probablement vouloir contacter si il sait ou pense que c'est une personne qu'il contacte fréquemment, de façon plus rapide que sans l'application. Il peut ensuite envoyer un message à une de ces personnes directement depuis l'application.
+Prenons un utilisateur lambda appelé Bob; Bob est en contact par sms avec plusieurs personnes différentes tout au long de la journée et doit souvent parcourir sa liste des contacts afin de trouver la bonne personne, car sa liste des derniers sms envoyés ne possède pas toujours les personnes les plus contactées par sms en haut de la liste. Il peut donc utiliser l'application pour obtenir directement les personnes qu'il va le plus probablement vouloir contacter en fonction de l'heure si il sait ou pense que c'est une personne qu'il contacte fréquemment, de façon plus rapide que sans l'application. Il peut ensuite envoyer un message à une de ces personnes directement depuis l'application.
 
 ## Matériel disponbile
 
@@ -27,11 +27,13 @@ Prenons un utilisateur lambda appelé Bob; Bob envoie des sms a plusieurs person
 
 ## Ressources utilisées dans le Projet
 
-+ En terme de capteurs, est utilisé la sonde système permettant d'obtenir la liste des sms utilisée par l'application de gestion des sms du télephone. Les données utiles pour notre projet obtenues par ces capteurs seront, une fois extraites de la base de donnée SQLite via un curseur :
-    + la personne contactée par sms
++ En terme de capteurs, est utilisé la sonde système permettant d'obtenir l'historique des sms utilisée par l'application de gestion des sms du télephone. Les données utiles pour notre projet obtenues par ces capteurs seront, une fois extraites de la base de donnée SQLite via un curseur :
+    + le nom et numéro de la personne contactée par sms
     + la date et l'heure de l'envoi du sms
+    + le type de sms (entrant ou sortant)
+    + le nombre de caractères
 + En terme d'API, est utilisé android.provider.Telephony.Sms.Conversations ([Lien vers la doc](https://developer.android.com/reference/android/provider/Telephony.Sms.Conversations.html)) pour avoir accès aux sms envoyés.
 
 ## Faisabilité des choix
 
-Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android qui permet d'accéder à la base de données stockant tous les sms envoyés par l'application d'Android de gestion des sms. Il sera ainsi possible de récupérer toutes les informations dont nous avons besoin pour fournir suffisamment de données à l'algorithme d'apprentissage qui pourra alors déduire les personnes les plus fréquement contactées par sms.
+Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android qui permet d'accéder à la base de données stockant tous les sms envoyés et reçus par l'application d'Android de gestion des sms. Il sera ainsi possible de récupérer toutes les informations dont nous avons besoin pour fournir suffisamment de données à l'algorithme d'apprentissage qui pourra alors déduire les personnes les plus fréquement contactées par sms.

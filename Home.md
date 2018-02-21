@@ -57,8 +57,26 @@ La façon la plus rapide de déployer le backend (coté serveur) et le frontend 
 La façon la plus simple en dehors de ce déploiement est de créer un compte Azure car une trop grosse partie dépend d'Azure pour déployer en local ou sur un container. <br>
 Les étapes pour déployer le backend/frontend Azure sont les suivantes : 
 + Création d'un compte Azure
-+ Création d'un service Mobile (connection Client et Backend)
+  + Aller sur https://azure.microsoft.com/fr-fr/
+  + Créer un compte gratuit (Appuyer sur Compte Gratuit -> Démarrer gratuitement)
+  + Entrer vos informations personnelles
+  + Accéder au dashboard du Cloud une fois le compte validé
++ Création d'un service Mobile (liaison Client et Backend)
+    + Onglet App Services -> Ajouter -> Application Mobile -> Créer
+    + Créer un nouveau groupe de ressources (entrer un nom significatif)
+    + Créer un plan app service en Europe de l'Ouest
+    + Une fois le service créé il faut créer les tables de la base de données : 
+      + Sélectionner le service créé, et dans la page qui s'ouvre choisir Easy Tables
+      + 
 + Création de deux services web (Machine Learning et Frontend)
+  + Pour le Machine learning :
+    + Onglet App Services -> Ajouter -> Application Web -> Créer
+    + Choisir le même groupe de ressources qu'au dessus
+    + Choisir le même plan app service qu'au dessus
+  + Pour le Frontend : 
+    + Onglet App Services -> Ajouter -> Application Web -> Créer
+    + Choisir le même groupe de ressources qu'au dessus
+    + Choisir le même plan app service qu'au dessus
 + (optionnel) Création d'une VM
 
 ## Répartition des tâches

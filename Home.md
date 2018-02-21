@@ -2,9 +2,9 @@
 
 ## Présentation du projet
 
-Nom 1 : Loïc DALIAN  
-Nom 2 : Matthieu BARZELLINO  
-Nom du Projet : Sms Analysis App  
+Nom du Projet : Sms Analysis App
+Member de l'équipe 1 : Loïc DALIAN  
+Member de l'équipe 2 : Matthieu BARZELLINO  
 
 ## Courte description
 

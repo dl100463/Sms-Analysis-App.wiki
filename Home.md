@@ -17,12 +17,12 @@ Il peut donc utiliser l'application pour obtenir directement les personnes qu'il
 
 ## Matériel disponbile
 
-+ Référence du SmartPhone : Motorola G3 2015
-+ Caractéristiques techniques :
+### Référence du SmartPhone : Motorola G3 2015
+### Caractéristiques techniques :
     + [Lien vers les fiches techniques du constructeur](https://www.motorola.com/us/products/moto-g-gen-3) (vers le bas de la page)
     + Résumé des fiches techniques en terme de ressources du SmartPhone (capteurs mais aussi Data collectés par le Mobile) : Gps, Proximity sensor, Accelerometer, Ambient light sensor
-+ Caractéristiques de l'OS : Android 5.1.1
-+ Caractéristiques des environnements logiciels utilisables pour développer sur ce SmartPhone : Android studio, Visual Studio (Xamarin)
+### Caractéristiques de l'OS : Android 5.1.1
+### Caractéristiques des environnements logiciels utilisables pour développer sur ce SmartPhone : Android studio, Visual Studio (Xamarin)
 
 ## Ressources utilisées dans le Projet
 
@@ -47,5 +47,28 @@ La gestion de l'énergie étant un point important donné dans les guidelines de
 
 ## Déploiement du Cloud (backend + frontend)
 
-La façon la plus rapide de déployer le serveur est de récupérer l'ensemble des services via Azure MarketPlace, mais pas de façon gratuite et le temps de création d'un compte Marketplace (vérification des données personnelles, vérification des services, création du dossier) ne permet pas d'effectuer la livraison client prévue par Azure à temps pour la fin du bimestre. <br>
-La façon la plus simple en dehors de ce déploiement est de créer un compte Azure car une trop grosse partie dépend d'Azure pour déployer en local ou sur un container.
+La façon la plus rapide de déployer le backend (coté serveur) et le frontend (affichage des informations) est de récupérer l'ensemble des services via Azure MarketPlace, mais pas de façon gratuite et le temps de création d'un compte Marketplace (vérification des données personnelles, vérification des services, création du dossier) ne permet pas d'effectuer la livraison client prévue par Azure à temps pour la fin du bimestre. <br>
+La façon la plus simple en dehors de ce déploiement est de créer un compte Azure car une trop grosse partie dépend d'Azure pour déployer en local ou sur un container. <br>
+Les étapes pour déployer le serveur
+
+## Répartition des tâches
+
+### Loïc
+
++ Backend :
+  + Récupération des données via un backend NodeJS
+  + Stockage dans une BD SQL après un premier traitement
+  + Machine Learning sur les données des SMS après nettoyage
+  + Interpretation des résultats et stockage dans une autre table de la BD
++ Frontend : 
+  + Affichage des données après envoi sur le client affichant les résultats
+
+### Matthieu
+
++ Client Android :
+  + Récuperation des données de la sonde système pour les SMS
+  + Construction des vecteurs utilisés par le Machine Learning dans une matrice
+  + Envoi des données vers le Cloud
+  + Gestion de la batterie et des connexions intermittentes
++ Frontend : 
+  + Affichage responsive

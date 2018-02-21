@@ -41,15 +41,24 @@ Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android 
 
 La gestion de l'énergie étant un point important donné dans les guidelines de notre projet, nous avons utilisé une solution permettant une consommation minimum d'énergie. Ceci est possible grâce à l'utilisation de l'API 	android.app.job.JobScheduler ([Lien vers la doc](https://developer.android.com/reference/android/app/job/JobScheduler.html)). Cette Api permet de programmer un service android qui sera exécuté de manière régulière (ici nous faisons une mise à jour des sms de l'application toutes les 2 heures). Notre service gère également automatiquement la connexion réseau (la mise à jour ne se fait que si le smartphone est connecté) et la batterie (uniquement lorsque le smartphone est en charge). Ceci nous permet d'optimiser la gestion de l'énergie et des mises à jour de la base de donnée lors de l'utilisation de notre application.
 
-## Déploiement du Client Android
+## Déploiement
 
-.
+### Client Android
 
-## Déploiement du Cloud (backend + frontend)
++ Cloner ce repository
++ Lancer Android Studio et importer le projet
++ Brancher le portable en USB
++ Lancer l'application sur un portable Android
+
+### Cloud (backend + frontend)
 
 La façon la plus rapide de déployer le backend (coté serveur) et le frontend (affichage des informations) est de récupérer l'ensemble des services via Azure MarketPlace, mais pas de façon gratuite et le temps de création d'un compte Marketplace (vérification des données personnelles, vérification des services, création du dossier) ne permet pas d'effectuer la livraison client prévue par Azure à temps pour la fin du bimestre. <br>
 La façon la plus simple en dehors de ce déploiement est de créer un compte Azure car une trop grosse partie dépend d'Azure pour déployer en local ou sur un container. <br>
-Les étapes pour déployer le serveur
+Les étapes pour déployer le backend/frontend Azure sont les suivantes : 
++ Création d'un compte Azure
++ Création d'un service Mobile (connection Client et Backend)
++ Création de deux services web (Machine Learning et Frontend)
++ (optionnel) Création d'une VM
 
 ## Répartition des tâches
 

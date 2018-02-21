@@ -10,11 +10,12 @@ Nom du Projet : Sms Analysis App
 
 ## Courte description
 
-Ce projet a pour but de réaliser une application qui permettrait de savoir quelles sont les personnes avec lesquelles un utilisateur est le plus en contact par sms selon la plage horaire où il se trouve, non seulement pour qu'il puisse satisfaire sa curiosité mais surtout pour lui présenter rapidement les contacts qu'il contacte le plus souvent par sms dans la plage horaire où il se trouve pour gagner du temps.
+Ce projet a permis de réaliser une application qui permet de savoir quelles sont les personnes avec lesquelles un utilisateur est le plus en contact par sms ainsi que le pourcentage du type d'échange qu'il a avec ces contacts, ici choisis comme type "Chat" (envois rapides sur la durée et/ou courts en contenu) et type "Mail" (envois lent sur la durée et/ou longs en contenu). L'application peut aussi déterminer quelle personne a le plus de chances d'être contactée dans une période de temps donnée (Matin / Midi / Après-midi / Soir) pour offrir un avantage par rapport à juste regarder sa liste de contacts.
 
 ## Un scénario d'illustration du Projet
 
-Prenons un utilisateur lambda appelé Bob; Bob est en contact par sms avec plusieurs personnes différentes tout au long de la journée et doit souvent parcourir sa liste des contacts afin de trouver la bonne personne, car sa liste des derniers sms envoyés ne possède pas toujours les personnes les plus contactées par sms en haut de la liste. Il peut donc utiliser l'application pour obtenir directement les personnes qu'il va le plus probablement vouloir contacter en fonction de l'heure si il sait ou pense que c'est une personne qu'il contacte fréquemment, de façon plus rapide que sans l'application. Il peut ensuite envoyer un message à une de ces personnes directement depuis l'application.
+Prenons un utilisateur lambda appelé Bob; Bob est en contact par sms avec plusieurs personnes différentes tout au long de la journée et doit souvent parcourir sa liste des contacts afin de trouver la bonne personne, car sa liste des derniers sms envoyés ne possède pas toujours les personnes les plus contactées par sms en haut de la liste. <br>
+Il peut donc utiliser l'application pour obtenir directement les personnes qu'il va le plus probablement vouloir contacter en fonction de l'heure et du type d'échange qu'il a avec ses contacts favoris, de façon plus rapide que sans l'application. Il peut ensuite envoyer un message à une de ces personnes directement depuis l'application.
 
 ## Matériel disponbile
 
@@ -41,3 +42,12 @@ Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android 
 ## Gestion de l'énergie
 
 La gestion de l'énergie étant un point important donné dans les guidelines de notre projet, nous avons utilisé une solution permettant une consommation minimum d'énergie. Ceci est possible grâce à l'utilisation de l'API 	android.app.job.JobScheduler ([Lien vers la doc](https://developer.android.com/reference/android/app/job/JobScheduler.html)). Cette Api permet de programmer un service android qui sera exécuté de manière régulière (ici nous faisons une mise à jour des sms de l'application toutes les 2 heures). Notre service gère également automatiquement la connexion réseau (la mise à jour ne se fait que si le smartphone est connecté) et la batterie (uniquement lorsque le smartphone est en charge). Ceci nous permet d'optimiser la gestion de l'énergie et des mises à jour de la base de donnée lors de l'utilisation de notre application.
+
+## Déploiement du Client Android
+
+.
+
+## Déploiement du Cloud (backend + frontend)
+
+La façon la plus rapide de déployer le serveur est de récupérer l'ensemble des services via Azure MarketPlace, mais pas de façon gratuite et le temps de création d'un compte Marketplace (vérification des données personnelles, vérification des services, création du dossier) ne permet pas d'effectuer la livraison client prévue par Azure à temps pour la fin du bimestre. <br>
+La façon la plus simple en dehors de ce déploiement est de créer un compte Azure car une trop grosse partie dépend d'Azure pour déployer en local ou sur un container.

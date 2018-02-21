@@ -48,6 +48,7 @@ La gestion de l'énergie étant un point important donné dans les guidelines de
 + Cloner ce repository
 + Lancer Android Studio et importer le projet
 + Brancher le portable en USB
++ Autoriser les permissions de lecture de SMS dans les paramètres android
 + Lancer l'application sur un portable Android
 
 ### Cloud (backend + frontend)
